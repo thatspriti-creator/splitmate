@@ -1,0 +1,6 @@
+{
+  "name": "SplitMate",
+  "description": "Track Expenses. Split Bills. Stay Connected. Multi-color liquid glass personal and group expense tracker with UPI settlements, group chat, and smart bank SMS detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
